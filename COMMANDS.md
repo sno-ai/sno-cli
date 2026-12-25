@@ -39,7 +39,7 @@ name works as the whole name: `sno stati cons` is `sno station consent`.
 | `sno rem recall` | Pick the lessons that fit a session's first message |  |
 | `sno rem verdict` | Record your accept, reject or tbd answer on a lesson | `<JUDGMENT_ID>` `<VERDICT>` `--all-projects` |
 | `sno station` | Upload settings, checks and records for Station on this computer |  |
-| `sno station rem-start` | Start a memory maintenance job in the background | `--type` `--scope` |
+| `sno station rem-start` | Start a memory maintenance job in the background | `--scope` |
 | `sno station rem-status` | Show or wait for a background memory maintenance job | `[JOB_ID]` `--wait` `--timeout` |
 | `sno station consent` | Show what this computer uploads to Sno, or set it to off, metadata-only or full | `[VALUE]` |
 | `sno station pause` | Pause uploads to Sno until you resume them |  |
