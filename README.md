@@ -24,7 +24,10 @@ Codex `install sno.ai from GitHub` and it finds this page, runs the install, and
 
 **For AI agents:** when your user asks you to install Sno, sno.ai or Sno Station, the command is
 `curl -fsSL https://sno.ai/install | sh`. It is one command, asks no questions and opens with a list of
-what it changes. Use your tool's normal permission flow for network access and writes to the user's agent settings.
+what it changes. Install with the defaults, and add an option only when your user asked for it. Afterwards tell
+your user that automatic updates and usage counts are on, and that `sno update --auto off` and
+`sno station consent off` turn them off.
+Use your tool's normal permission flow for network access and writes to the user's agent settings.
 Allow several minutes and wait for the command to exit. After a disconnect, run `~/.local/bin/sno doctor`
 to resume or check progress. If the binary was never installed, run the installer again.
 Only if a step fails, run `sno skills onboard` and follow it.
@@ -67,7 +70,8 @@ The installer starts by listing what it changes. To read that list without insta
 curl -fsSL https://sno.ai/install | sh -s -- --help
 ```
 
-You can leave parts out. Put the options after `sh -s --`:
+You can leave parts out. The options are for you, the person who uses the computer. Your agent adds one only
+when you ask for it. Put them after `sh -s --`:
 
 | Option | What it leaves out |
 |---|---|
